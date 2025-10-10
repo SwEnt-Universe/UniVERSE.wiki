@@ -2,3 +2,4 @@
 This page contains links to our main sprint resources:
 * [Stand-Up Meeting Reports](https://docs.google.com/spreadsheets/d/1ngWrsjgtO382HJ0guAZzVqa2VC7j_QEAEozQSg9rBNs/edit?gid=252933291#gid=252933291)
 * [Sprint Retrospective](https://docs.google.com/spreadsheets/d/1-nJOGtxp4_ma_Pga5uS9nfgAHe2E2Xexo4uitAOSA90/edit?gid=3907767#gid=3907767)
+* [Corentin's Retrospective](https://docs.google.com/spreadsheets/d/14cT_kzGWvUwexjxKUCIRUcYpsMkVji1NPH6seaO4XVk/edit?gid=0#gid=0)
