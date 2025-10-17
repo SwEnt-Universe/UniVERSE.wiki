@@ -1,1 +1,1 @@
-//Put here the link of the M1 apk workflow run
+(https://github.com/SwEnt-Universe/UniVERSE/actions/runs/18584128727)
