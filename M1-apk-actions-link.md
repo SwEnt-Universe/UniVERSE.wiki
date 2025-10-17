@@ -1,1 +1,1 @@
-(https://github.com/SwEnt-Universe/UniVERSE/actions/runs/18584128727)
+https://github.com/SwEnt-Universe/UniVERSE/actions/runs/18584128727
