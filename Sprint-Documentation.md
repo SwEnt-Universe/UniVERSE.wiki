@@ -8,3 +8,4 @@ This page contains links to our main sprint resources:
 * [Arthur's Retrospective](https://docs.google.com/spreadsheets/d/1gpJqI1_NtpkBFfKeuVb1zI3YgxlYp2jZViTO_f2KB-Y/edit?gid=0#gid=0)
 * [Hans' Retrospective](https://docs.google.com/spreadsheets/d/17AmQwNTSdVwbDUzgfQ-_ki70DosTsZREnf-I1-i8ckQ/edit?gid=0#gid=0)
 * [Adela's Retrospective](https://docs.google.com/spreadsheets/d/1YQUlZtD1rAG8pQ37QoK2kuzpY4W80V2tl1VAE7BrER4/edit?usp=sharing)
+* [Raphael's Retrospective](https://docs.google.com/spreadsheets/d/146Od0IiySQore1oR5qEYqYkjaQZGRms2mdb-TYSC2Hs/edit?pli=1&gid=2085487343#gid=2085487343)
