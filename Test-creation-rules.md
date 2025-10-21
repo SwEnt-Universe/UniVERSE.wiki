@@ -26,3 +26,7 @@
  ### - only use runBlocking and runTests
  ### - runBlocking spends real time whereas runTest simulates time
  ### -> runTest depends on time-dependant coroutines, i.e where the `delay`, `withTimeout` or `debounce`calls are used. -> runTest simulates time so you don't have to wait, whereas runBlocking would wait 3 whole seconds if you had a delay(3000) -> slower tests 
+
+# C) Miscellaneous 
+### 1) Important: Hardcoded Strings, notably for UI (like error messages or titles etc.), should be defined in res/values/strings.xml
+### - Important: This will help clean tests for value comparaisons as the test should get the values from the same place as the screen does
