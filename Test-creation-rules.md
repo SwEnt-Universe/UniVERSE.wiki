@@ -19,4 +19,10 @@
 - Example: User edits profile, data persists
 
 # B) Test layout
-### 1) 
+### 1) Setup repository and viewmodel as attributes of the test class and initialize them in a function with the @Before tag
+ ### - Note this is the typical private lateinit var for your repository and viewmodel, which you initialise in a @Before fun setUp()
+### 2) Each test should setContent itself, no setContent before the tests !! you can make a helper function to set the content if you do it often :)
+### 3) about Corroutines, i.e runBlocking, runTests and setDispatchers
+ ### - only use runBlocking and runTests
+ ### - runBlocking spends real time whereas runTest simulates time
+ ### -> runTest depends on time-dependant coroutines, i.e where the `delay`, `withTimeout` or `debounce`calls are used. -> runTest simulates time so you don't have to wait, whereas runBlocking would wait 3 whole seconds if you had a delay(3000) -> slower tests 
