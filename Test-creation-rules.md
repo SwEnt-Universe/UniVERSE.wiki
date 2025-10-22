@@ -14,7 +14,7 @@
 - e.g the UserRepositoryFirestore, EventRepositoryFirestore.
 
 ### 4) End-to-End Tests, in androidTest. few tests
-- Use real repos (firestore), ViewModel, and UI together 
+- Use real repos (firestore emulated), ViewModel, and UI together 
 - Simulate user flows end-to-end 
 - Example: User edits profile, data persists
 
