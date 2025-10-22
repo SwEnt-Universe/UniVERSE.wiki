@@ -26,6 +26,10 @@
  ### - only use runBlocking and runTests
  ### - runBlocking spends real time whereas runTest simulates time
  ### -> runTest depends on time-dependant coroutines, i.e where the `delay`, `withTimeout` or `debounce`calls are used. -> runTest simulates time so you don't have to wait, whereas runBlocking would wait 3 whole seconds if you had a delay(3000) -> slower tests 
+### 4) RunWith
+### This is an annotation to help Junit decide the right test runner for your test class. 
+### Above your test class, if it's an instrumented test (e.g UI) put @RunWith(AndroidJUnit4::class) so that JUnit picks the right runner
+### it is mainly for clarity's sake 
 
 # C) Miscellaneous 
 ### 1) Important: Hardcoded Strings, notably for UI (like error messages or titles etc.), should be defined in res/values/strings.xml
