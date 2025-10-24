@@ -39,22 +39,22 @@ This is the standard workflow in an Android ViewModel:
 ```
 // Inside a ViewModel  
 fun onButtonClicked() {  
-    // 1\. viewModelScope.launch starts on Dispatchers.Main  
+    // 1. viewModelScope.launch starts on Dispatchers.Main  
     viewModelScope.launch {  
           
-        // 2\. Show a loading spinner (safe on Main thread)  
-        \_uiState.value \= UiState.Loading  
+        // 2. Show a loading spinner (safe on Main thread)  
+        _uiState.value = UiState.Loading  
           
-        // 3\. Switch to the IO dispatcher for the network call  
-        val result \= withContext(Dispatchers.IO) {  
+        // 3. Switch to the IO dispatcher for the network call  
+        val result = withContext(Dispatchers.IO) {  
             // This block runs on a background thread.  
             // It's safe to make a network call here.  
             repository.fetchDataFromApi()   
-        } // The network call is done\!  
+        } // The network call is done!  
           
-        // 4\. We are automatically back on Dispatchers.Main  
+        // 4. We are automatically back on Dispatchers.Main  
         // It's now safe to update the UI with the result.  
-        \_uiState.value \= UiState.Success(result)  
+        _uiState.value = UiState.Success(result)  
     }  
 }
 ```
