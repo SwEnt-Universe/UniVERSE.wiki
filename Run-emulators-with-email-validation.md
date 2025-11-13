@@ -1,0 +1,2 @@
+You can use the provided launch-emulators.sh to start the emulators and have the email verification links auto-validated when running the tests.
+If you use the firebase emulators:start command directly, you will need to click the links outpuuted into the terminal wihtin a minute to validate the email and pass the test. 
