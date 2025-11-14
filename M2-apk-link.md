@@ -1,1 +1,1 @@
-add link here
+[M2 apk](https://github.com/SwEnt-Universe/UniVERSE/actions/runs/19351784085)
