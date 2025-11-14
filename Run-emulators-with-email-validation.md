@@ -1,3 +1,3 @@
-You can use the provided [launch-emulators.sh](https://github.com/SwEnt-Universe/UniVERSE/blob/main/launch-emulators.sh) to start the emulators and have the email verification links auto-validated when running the tests. You might have to first run chmod +x [launch-emulators.sh](https://launch-emulators.sh/) to make the script executable
+You can use the provided [launch-emulators.sh](https://github.com/SwEnt-Universe/UniVERSE/blob/main/launch-emulators.sh) to start the emulators and have the email verification links auto-validated when running the tests. You might have to first `run chmod +x launch-emulators.sh` to make the script executable
 
 If you use the `firebase emulators:start` command directly, you will need to click the links outputed into the terminal wihtin a minute to pass the test. 
